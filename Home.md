@@ -4,7 +4,7 @@ Project carried out as part of my training. Documentation in French only.
 
 Projet réalisé dans le cadre de ma formation "Développeur d'application - Frontend" ([OpenClassRooms](https://openclassrooms.com)).
 
-Pour voir et tester l'application sur la page Github du projet : [todos](https://yoplala.github.io/todo-list/) !
+Page Github du projet : [todos](https://yoplala.github.io/todo-list/) !
 
 ![Image of the app](https://yoplala.github.io/todo-list/)
 

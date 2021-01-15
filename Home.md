@@ -10,6 +10,7 @@ Projet réalisé dans le cadre de ma formation "Développeur d'application - Fro
 ## Consignes
 
 1. Corrections de bugs et améliorations
+
 Voir les [commits](https://github.com/Yoplala/todo-list/commits/main) "Correction #".
 
 2. Compléter les tests (Jasmine)

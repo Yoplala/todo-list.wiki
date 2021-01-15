@@ -35,5 +35,14 @@ Ces points ne nous concernent pas pour le moment mais sont à garder en tête si
 
 
 ## Accessibilité
+
+![Accessibilité Todolistme](https://i.ibb.co/ZzxFgdW/Audit-Todolistme-Performance.png)
+
+
+
+![Accessibilité Todos](https://i.ibb.co/RY1zv7y/Audit-Todos-Performance.png)
+
+
+
 ## Bonnes pratiques
 ## Référencement

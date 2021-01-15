@@ -4,6 +4,7 @@ Project carried out as part of my training. Documentation in French only.
 
 Projet réalisé dans le cadre de ma formation "Développeur d'application - Frontend" ([OpenClassRooms](https://openclassrooms.com)).
 
+## Todos
 
 ![Image of the app](https://i.ibb.co/8BQ2dtj/Todos.png)
 

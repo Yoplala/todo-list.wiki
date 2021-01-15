@@ -45,11 +45,15 @@ Ces points ne nous concernent pas pour le moment mais sont à garder en tête si
 
 ![Accessibilité Todolistme](https://i.ibb.co/yPKdqtX/Audit-Todolistme-Accessibilit.png)
 
-
-
+En terme d'accessibilité, notre concurrent a de nombreux axes d'amélioration dont il devrait tenir compte : 
+* Le contraste de l'application est trop faible, ce qui nuit à la lisibilité.
+* La sémantique des contrôles de l'application est capitale pour les technologies d'assistance. Or il manque un titre aux `<iframe>`, des attributs `[alt]` aux images et des labels aux éléments de formulaire.
+* Améliorer la navigation au clavier en évitant de sauter un niveau de titre (H3) pour les technologies d'assistance.
+* Signaler la langue de l'application avec un attribut `[lang]` adapté.
 
 ![Accessibilité Todos](https://i.ibb.co/gJqbCPG/Audit-Todos-Accessibilit.png)
 
+De notre côté, nous devons surtout ajouter un label à un élément de formulaire (`input.new-todo`). De manière globale, nous essayerons de garder en têtes les normes de la [Web Accessibility Initiative (WAI)](https://www.w3.org/WAI/) du W3C.
 
 
 ## Bonnes pratiques

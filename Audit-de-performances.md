@@ -43,12 +43,12 @@ Ces points ne nous concernent pas pour le moment mais sont à garder en tête si
 
 ## Accessibilité
 
-![Accessibilité Todolistme](https://i.ibb.co/8D4TWdD/Audit-Todolistme-Accessibilit.png)
+![Accessibilité Todolistme](https://i.ibb.co/yPKdqtX/Audit-Todolistme-Accessibilit.png)
 
 
 
 
-![Accessibilité Todos](https://i.ibb.co/Jm8Q09x/Audit-Todos-Accessibilit.png)
+![Accessibilité Todos](https://i.ibb.co/gJqbCPG/Audit-Todos-Accessibilit.png)
 
 
 

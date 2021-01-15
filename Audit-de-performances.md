@@ -16,9 +16,7 @@ Nos résultats pour les **performances** et les **bonnes pratiques** sont déjà
 
 ***
 
-## Détails
-
-### Performance
+## Performance
 
 ![Performance Todolistme](https://i.ibb.co/ZzxFgdW/Audit-Todolistme-Performance.png)
 
@@ -36,6 +34,6 @@ Ces points ne nous concernent pas pour le moment mais sont à garder en tête si
 
 
 
-### Accessibilité
-### Bonnes pratiques
-### Référencement
+## Accessibilité
+## Bonnes pratiques
+## Référencement

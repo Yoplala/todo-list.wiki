@@ -24,4 +24,4 @@ Page Github du projet : [todos](https://yoplala.github.io/todo-list/) !
 
 4. Rédaction du guide utilisateur et de la documentation technique
 
-Le point 4 a été réalisé avec [JSDoc](https://jsdoc.app/).
+> Réalisé avec [JSDoc](https://jsdoc.app/).

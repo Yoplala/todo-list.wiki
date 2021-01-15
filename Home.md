@@ -1,1 +1,14 @@
-Welcome to the todo-list wiki!
+# Todos - A todo list project
+
+Project carried out as part of my training. Documentation in French only.
+
+Projet réalisé dans le cadre de ma formation "Développeur d'application - Frontend" (OpenClassRooms).
+
+## Consignes
+
+1. Corrections de bugs et améliorations
+2. Compléter les tests (Jasmine)
+3. Audit de performances (avec comparaison d'un site concurrent [TodoListMe](http://todolistme.net/))
+4. Rédaction de la documentation technique
+
+Le point 4 a été réalisé avec [JSDoc](https://jsdoc.app/).

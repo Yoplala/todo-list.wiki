@@ -19,7 +19,7 @@ Projet réalisé dans le cadre de ma formation "Développeur d'application - Fro
 
 2. Compléter les tests (Jasmine)
 
-> Voir les [commits](https://github.com/Yoplala/todo-list/commits/main) "Test #".
+> Voir les [commits](https://github.com/Yoplala/todo-list/commits/main) "Test #" et les .
 
 3. Audit de performances (avec comparaison d'un site concurrent [TodoListMe](http://todolistme.net/))
 

@@ -10,6 +10,8 @@ Projet réalisé dans le cadre de ma formation "Développeur d'application - Fro
 ## Consignes
 
 1. Corrections de bugs et améliorations
+Voir les [commits](https://github.com/Yoplala/todo-list/commits/main) "Correction #".
+
 2. Compléter les tests (Jasmine)
 3. Audit de performances (avec comparaison d'un site concurrent [TodoListMe](http://todolistme.net/))
 4. Rédaction du guide utilisateur et de la documentation technique

@@ -21,6 +21,7 @@ Page Github du projet : [todos](https://yoplala.github.io/todo-list/) !
 
 3. Audit de performances (avec comparaison d'un site concurrent [TodoListMe](http://todolistme.net/))
 
+> Voir la page [Audit de performances](https://github.com/Yoplala/todo-list/wiki/Audit-de-performances).
 
 4. Rédaction du guide utilisateur et de la documentation technique
 

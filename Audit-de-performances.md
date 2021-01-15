@@ -20,7 +20,21 @@ Nos résultats pour les **performances** et les **bonnes pratiques** sont déjà
 
 ### Performance
 
-![Performance Todolistme](https://i.ibb.co/ZzxFgdW/Audit-Todolistme-Performance.png)![Performance Todos](https://i.ibb.co/RY1zv7y/Audit-Todos-Performance.png)
+![Performance Todolistme](https://i.ibb.co/ZzxFgdW/Audit-Todolistme-Performance.png)
+
+Concernant la performance, notre concurrent devrait améliorer et corriger les points suivants : 
+* Utilisation de formats d'image optimisés ;
+* Utilisation du protocole HTTP/2 ;
+* Suppression du code Javascript non utilisé ;
+* Éviter l'utilisation de `document.write()` ;
+* Définir une largeur et une hauteur explicites pour les images ;
+* Augmenter la durée de vie du cache.
+
+![Performance Todos](https://i.ibb.co/RY1zv7y/Audit-Todos-Performance.png)
+
+Ces points ne nous concernent pas pour le moment mais sont à garder en tête si on changeait l'hébergement de l'application ou si on ajoutait des images.
+
+
 
 ### Accessibilité
 ### Bonnes pratiques

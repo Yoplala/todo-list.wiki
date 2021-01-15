@@ -3,7 +3,8 @@
 Project carried out as part of my training. Documentation in French only.
 
 Projet réalisé dans le cadre de ma formation "Développeur d'application - Frontend" (OpenClassRooms).
-![Image of the app](https://mega.nz/file/ZFp1VSgJ#KeT3I8LRYYY1w1gzr9MttUF8iTfAXGF_tf-31m3GBug)
+
+![Image of the app]()
 
 
 ## Consignes

@@ -6,7 +6,7 @@ Projet réalisé dans le cadre de ma formation "Développeur d'application - Fro
 
 Page Github du projet : [todos](https://yoplala.github.io/todo-list/) !
 
-![Image of the app](https://yoplala.github.io/todo-list/)
+![Image of the app](https://ibb.co/qn29WVR)
 
 
 ## Consignes

@@ -40,11 +40,15 @@ En bas à gauche de l'application, un compteur indique le nombre de tâches acti
 
 ## Filtrer les tâches
 
+Trois filtres, en bas de l'application, permettent de changer l'affichage des tâches. "**All**" les affiche toutes (par défaut), "**Active**" n'affiche que les tâches non-terminées et "**Completed**" n'affiche que les tâches terminées.
+
 ![Filtres](https://i.ibb.co/QK9MHnM/Filtres-1.png)
 ![Filtres](https://i.ibb.co/0sWcjmX/Filtres-2.png)
 ![Filtres](https://i.ibb.co/ZmVTLzL/Filtres-3.png)
 
 
 ## Supprimer toutes les tâches complétées
+
+Enfin, le bouton "**Clear Completed**", qui apparaît en bas à droite dès qu'une tâche est terminée, permet de supprimer toutes les tâches terminées d'un seul coup.
 
 ![Supprimer les tâches complétées](https://i.ibb.co/tcF0myV/Supprimer-les-t-ches-termin-es.png)

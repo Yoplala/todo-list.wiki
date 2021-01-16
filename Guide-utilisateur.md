@@ -18,7 +18,7 @@ Pour l'éditer, il suffit de double cliquer sur le texte de la tâche.
 
 ## Changer le statut d'une tâche (active ou terminée)
 
-Pour marquer une tâche comme terminée, il suffit de cocher le cercle devant la tâche en question. En cas d'erreur, on peut cocher à nouveau pour rendre la tâche active.
+Pour marquer une tâche comme terminée, il suffit de cocher le cercle devant la tâche en question. En cas d'erreur, on peut la décocher pour rendre la tâche active.
 
 ![Terminer une tâche](https://i.ibb.co/r48df2W/Terminer-une-t-che-1.png)
 ![Terminer une tâche](https://i.ibb.co/1q8kVq0/Terminer-une-t-che-2.png)

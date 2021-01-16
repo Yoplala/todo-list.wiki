@@ -57,5 +57,13 @@ De notre côté, nous devons surtout ajouter un label à un élément de formula
 
 
 ## Bonnes pratiques
+
+![Bonnes pratiques Todolistme](https://i.ibb.co/VgHx04m/Audit-Todolistme-Practices.png)
+![Bonnes pratiques Todos](https://i.ibb.co/g37wZqn/Audit-Todos-Practices.png)
+
 ## Référencement
+
+![SEO Todolistme](https://i.ibb.co/3yVMB92/Audit-Todolistme-SEO.png)
+![SEO Todos](https://i.ibb.co/5MhhS77/Audit-Todos-SEO.png)
+
 ## Conclusion

@@ -43,12 +43,15 @@ En bas à gauche de l'application, un compteur indique le nombre de tâches acti
 Trois filtres, en bas de l'application, permettent de changer l'affichage des tâches. 
 
 * "**All**" les affiche toutes (par défaut) : 
+
 ![Filtres](https://i.ibb.co/QK9MHnM/Filtres-1.png)
 
 * "**Active**" n'affiche que les tâches non-terminées : 
+
 ![Filtres](https://i.ibb.co/0sWcjmX/Filtres-2.png)
 
 * "**Completed**" n'affiche que les tâches terminées : 
+
 ![Filtres](https://i.ibb.co/ZmVTLzL/Filtres-3.png)
 
 

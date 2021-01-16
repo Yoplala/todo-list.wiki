@@ -92,3 +92,4 @@ Pour le reste, nous devons rester vigilant aux points mentionnés dans cet audit
 * cache optimal ;
 * veille sur les bibliothèques et outils utilisés.
 
+Un axe de développement intéressant et qui ferait une réelle différence serait de veiller à ce que notre application respecte les [règles et recommandations](https://web.dev/pwa-checklist/) des [Progressive Web Apps (PWA)](https://fr.wikipedia.org/wiki/Progressive_web_app).
